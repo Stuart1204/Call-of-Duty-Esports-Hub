@@ -166,11 +166,17 @@
     for (const [pid, photo] of Object.entries(state.photoOverrides || {})) {
       if (runtime.players[pid] && photo) runtime.players[pid].photo = photo;
     }
-    // Official roster overrides
+    // Official roster overrides — only apply if the official data hasn't changed
+    // since the override was saved, so published roster updates reach everyone.
     const overrides = saved.rosterOverrides || {};
     for (const [teamId, ov] of Object.entries(overrides)) {
       const team = runtime.teams[teamId];
       if (!team) continue;
+      const base = DATA.teams[teamId];
+      const sameBase = ov.base && base &&
+        JSON.stringify(ov.base.roster || []) === JSON.stringify(base.roster || []) &&
+        JSON.stringify(ov.base.bench || []) === JSON.stringify(base.bench || []);
+      if (!sameBase) continue;
       if (Array.isArray(ov.roster)) team.roster = ov.roster;
       if (Array.isArray(ov.bench)) team.bench = ov.bench;
     }
@@ -191,7 +197,12 @@
     const rosterOverrides = {};
     for (const team of Object.values(runtime.teams)) {
       if (team.custom) continue;
-      rosterOverrides[team.id] = { roster: (team.roster || []).map(x => x || null), bench: (team.bench || []).map(x => x || null) };
+      const base = DATA.teams[team.id];
+      rosterOverrides[team.id] = {
+        roster: (team.roster || []).map(x => x || null),
+        bench: (team.bench || []).map(x => x || null),
+        base: base ? { roster: (base.roster || []).slice(), bench: (base.bench || []).slice() } : null,
+      };
     }
     const payload = {
       league: state.league,
