@@ -169,7 +169,7 @@ To make a change live for everyone:
 ./publish.sh "One Coin: Eiji in, Freezy & Marvel to bench"
 ```
 
-It regenerates `data.js` from `data.json`, commits and pushes. GitHub Pages rebuilds in about 30 seconds at https://stuart1204.github.io/Call-of-Duty-Esports-Hub/.
+It regenerates `data.js` from `data.json`, commits all changes (data, logos, docs) and pushes. GitHub Pages rebuilds in about 30 seconds at https://stuart1204.github.io/Call-of-Duty-Esports-Hub/.
 
 If you only want to regenerate `data.js` without publishing:
 

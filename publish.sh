@@ -16,7 +16,7 @@ with open('data.js', 'w') as f:
 print('data.js regenerated from data.json')
 PY
 
-git add data.json data.js
+git add -A
 if git diff --cached --quiet; then
     echo "No data changes to publish."
     exit 0
