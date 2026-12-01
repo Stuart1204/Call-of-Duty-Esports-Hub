@@ -1141,14 +1141,16 @@
    "color": "#d4af37",
    "logo": "assets/logos/mobile/onecoin.png",
    "roster": [
-    "mob-freezy",
+    "mob-eiji",
     "mob-jezz",
-    "mob-marvel",
     "mob-seven",
-    "mob-solo"
+    "mob-solo",
+    "mob-tectonic"
    ],
    "bench": [
-    "mob-tectonic"
+    "mob-freezy",
+    "mob-marvel",
+    null
    ],
    "staff": [],
    "official": true,
@@ -10233,6 +10235,24 @@
    "teamId": "ch-67a6e7",
    "stats": null,
    "mw4": true
+  },
+  "mob-eiji": {
+   "id": "mob-eiji",
+   "name": "Eiji",
+   "country": "Philippines",
+   "league": "mob",
+   "role": "Player",
+   "photo": null,
+   "status": "signed",
+   "teamId": "mob-onecoin",
+   "stats": null,
+   "accolades": {
+    "rings": [],
+    "majors": [],
+    "ewc": [],
+    "seasonMvps": []
+   },
+   "realName": "Abraham Jose Agbing"
   }
  },
  "intel": [
@@ -10401,6 +10421,10 @@
    "Pegg": {
     "realName": "Wang Jiahui",
     "nativeName": "王家辉"
+   },
+   "King": {
+    "realName": "Lin Yi-cheng",
+    "nativeName": "林奕承"
    }
   }
  }
