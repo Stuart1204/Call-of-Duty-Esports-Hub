@@ -32,7 +32,7 @@ Everything is local — fonts, logos, player photos and the PNG share-card expor
 | Tab | Teams | Roster slots | Player market | Notes |
 |---|---|---|---|---|
 | **CDL** | 12 | 48 starters | 0 CDL FAs + 152 CDC market | Official 2027 rosters, staff, real 2027 Breaking Point stats |
-| **Challengers** | 28 | 112 | 44 | Cup 2 top teams, Cup 1 winners, Monster Invitational teams and notable orgs |
+| **Challengers** | 27 | 108 | 44 | Cup 2 top teams, Cup 1 winners, Monster Invitational teams and notable orgs |
 | **Warzone** | 29 | 3v3 | 152 | The Warzone Rostermania fantasy-draft universe |
 | **CODM** | 16 | 5v5 + bench | — | Every team qualified for the 2026 World Championship |
 
@@ -47,13 +47,14 @@ Everything is local — fonts, logos, player photos and the PNG share-card expor
 
 ### Challengers
 - Refreshed to the **Cup 2** top teams from every region:
-  - NA: OMiT Brooklyn, FriesInTheBag, Huntsmen, OrglessWIN, Torn Paradox, Telluride Bush, Stallions Black, Telluride Bush B
+  - NA: OMiT Brooklyn, Gentle Pink, Huntsmen, Gentle Green, Torn Esports, Telluride Bush, Stallions Black, Telluride Bush B
   - EU: Project 7, Project 7 EU, The Pit, Rauzan Esport, BTD Esports, BBL Bandits
   - AP: Mindfreak.Black, Mindfreak, Unity Visual AP, i2
   - LA: Origin, Unity Visual, Gigiz, Team zNxcho
   - ME: Riyadh Falcons Academy, ZERO, Reapers, 67a6e7 najdd
-- Kept the notable orgs: **FC Stallions, OMiT, Telluride Bush, Torn, Huntsmen, Project 7, The Pit, Riyadh Falcons Academy and Gentle Mates Academy**.
-- **Minor 1 / Kickoff Classic qualifiers** are all present: OrglessWIN, FriesInTheBag, OMiT Brooklyn and Huntsmen.
+- Kept the notable orgs: **FC Stallions, OMiT, Telluride Bush, Torn Esports, Huntsmen, Project 7, The Pit and Riyadh Falcons Academy**.
+- **Gentle Green and Gentle Pink** are the official Gentle Mates academy teams (formerly OrglessWIN and FriesInTheBag), with coaches Xotic and Denza.
+- **Minor 1 / Kickoff Classic qualifiers** are all present: Gentle Green, Gentle Pink, OMiT Brooklyn and Huntsmen.
 - 44 Challengers free agents, including displaced Cup 2 players and the Open bracket pool.
 - No stats for Challengers, matching the circuit’s public data.
 
@@ -119,7 +120,7 @@ All edits, custom teams, custom players, tier lists, photo overrides and theme a
 - Stats are the **2027 MW4 season only** (minimum 5 maps). No 2026/2025 fallback samples are used.
 - **Vik** is listed as **zVik** on Breaking Point; his card shows the alias.
 - CDL major counts track first-place finishes at S-tier events; online-only GameBattles/cash cups are filtered out.
-- The 2027 season is in progress; this is a snapshot from **November 24, 2026**.
+- The 2027 season is in progress; this is a snapshot from **December 1, 2026**.
 - Real names are shown only when confirmed by a public source. Where Chinese characters could not be verified, the player keeps their English/pinyin name only.
 - Team names, logos and player likenesses belong to their respective owners. This is a non-commercial fan project, not affiliated with Activision, the CDL, Breaking Point or any team.
 
