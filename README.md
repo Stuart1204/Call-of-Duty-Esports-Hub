@@ -139,8 +139,9 @@ All edits, custom teams, custom players, tier lists, photo overrides and theme a
 ├── index.html              # app shell, tabs, views, modals
 ├── styles.css              # design system, themes, responsive
 ├── app.js                  # roster builder, tiers, H2H, trophies, uploads
-├── data.js                 # canonical data
-├── data.json               # same data, easier to edit
+├── data.json               # canonical data — edit this
+├── data.js                 # generated browser copy (do not edit by hand)
+├── publish.sh              # regenerate data.js, commit and push to the live site
 ├── fonts-local.css         # self-hosted fonts
 ├── assets/
 │   ├── logos/cdl|challengers|mobile|warzone/
@@ -154,7 +155,22 @@ All edits, custom teams, custom players, tier lists, photo overrides and theme a
 └── README.md
 ```
 
-If you edit `data.json`, regenerate `data.js`:
+### Publishing your own changes
+
+The live site is GitHub Pages built from this repo, so **only someone with push access (you) can publish changes globally**. Edits made in the browser (drag-and-drop, custom teams, photo uploads) stay in your own browser's localStorage and are never seen by other visitors.
+
+To make a change live for everyone:
+
+1. Edit `data.json` in any editor — rosters live in `teams.<id>.roster` (starters) and `teams.<id>.bench`, players in `players`.
+2. Run the publish script:
+
+```bash
+./publish.sh "One Coin: Eiji in, Freezy & Marvel to bench"
+```
+
+It regenerates `data.js` from `data.json`, commits and pushes. GitHub Pages rebuilds in about 30 seconds at https://stuart1204.github.io/Call-of-Duty-Esports-Hub/.
+
+If you only want to regenerate `data.js` without publishing:
 
 ```bash
 python3 - <<'PY'
