@@ -1557,7 +1557,7 @@
    "region": "AP",
    "color": "#D50000",
    "logo": "assets/logos/warzone/t1.webp",
-   "roster": [],
+   "roster": ["wz-echo1867", "wz-disrrpt", "wz-spam"],
    "bench": [],
    "staff": [],
    "official": true,
