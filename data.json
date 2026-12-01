@@ -54,7 +54,6 @@
     "ch-rauzan",
     "ch-btd",
     "ch-bbl",
-    "ch-gentlematesacademy",
     "ch-mindfreakblack",
     "ch-mindfreak",
     "ch-unityap",
@@ -725,12 +724,12 @@
   "ch-orglesswin": {
    "id": "ch-orglesswin",
    "league": "ch",
-   "name": "OrglessWIN",
-   "short": "OW",
+   "name": "Gentle Green",
+   "short": "GMG",
    "city": "",
    "region": "NA",
-   "color": "#64748b",
-   "logo": "assets/logos/challengers/orglesswin.svg",
+   "color": "#8FD9A8",
+   "logo": "assets/logos/challengers/gentlemates-green.png",
    "roster": [
     "ch-flames",
     "ch-craze",
@@ -740,20 +739,26 @@
    "bench": [
     null
    ],
-   "staff": [],
+   "staff": [
+    {
+     "name": "Xotic",
+     "country": "United States",
+     "role": "Head Coach"
+    }
+   ],
    "official": true,
    "challengers": true,
-   "note": "Cup 2 NA top 4 · Cup 1 champion · Minor 1 qualifier"
+   "note": "Gentle Mates academy · Cup 1 champion · Minor 1 qualifier"
   },
   "ch-fries": {
    "id": "ch-fries",
    "league": "ch",
-   "name": "FriesInTheBag",
-   "short": "FRIES",
+   "name": "Gentle Pink",
+   "short": "GMP",
    "city": "",
    "region": "NA",
-   "color": "#d97706",
-   "logo": "assets/logos/challengers/fries.png",
+   "color": "#F7A8C4",
+   "logo": "assets/logos/challengers/gentlemates-pink.png",
    "roster": [
     "ch-manny",
     "ch-kb",
@@ -763,15 +768,21 @@
    "bench": [
     null
    ],
-   "staff": [],
+   "staff": [
+    {
+     "name": "Denza",
+     "country": "Belgium",
+     "role": "Head Coach"
+    }
+   ],
    "official": true,
    "challengers": true,
-   "note": "Cup 2 NA runner-up · Minor 1 qualifier"
+   "note": "Gentle Mates academy · Cup 2 NA runner-up · Minor 1 qualifier"
   },
   "ch-torn": {
    "id": "ch-torn",
    "league": "ch",
-   "name": "Torn Paradox",
+   "name": "Torn Esports",
    "short": "TORN",
    "city": "",
    "region": "NA",
@@ -1112,24 +1123,6 @@
    "official": true,
    "challengers": true,
    "note": "Cup 2 ME runner-up · Cup 1 champion"
-  },
-  "ch-gentlematesacademy": {
-   "id": "ch-gentlematesacademy",
-   "league": "ch",
-   "name": "Gentle Mates Academy",
-   "short": "GMA",
-   "city": "",
-   "region": "EU",
-   "color": "#e91e63",
-   "logo": "assets/logos/challengers/gentlemates.webp",
-   "roster": [],
-   "bench": [
-    null
-   ],
-   "staff": [],
-   "official": true,
-   "challengers": true,
-   "note": "Notable academy · roster TBA"
   },
   "mob-onecoin": {
    "id": "mob-onecoin",
