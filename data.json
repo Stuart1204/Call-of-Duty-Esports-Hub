@@ -65,7 +65,8 @@
     "ch-falconsacademy",
     "ch-zero",
     "ch-reapers",
-    "ch-67a6e7"
+    "ch-67a6e7",
+    "ch-sgp"
    ],
    "freeAgents": [
     "ch-brack",
@@ -882,7 +883,7 @@
    "logo": "assets/logos/challengers/stallions.png",
    "roster": [
     "ch-andi",
-    "ch-encourage",
+    null,
     "ch-felo",
     "ch-leib"
    ],
@@ -1557,7 +1558,11 @@
    "region": "AP",
    "color": "#D50000",
    "logo": "assets/logos/warzone/t1.webp",
-   "roster": ["wz-echo1867", "wz-disrrpt", "wz-spam"],
+   "roster": [
+    "wz-echo1867",
+    "wz-disrrpt",
+    "wz-spam"
+   ],
    "bench": [],
    "staff": [],
    "official": true,
@@ -2193,6 +2198,28 @@
    "official": true,
    "challengers": true,
    "note": "Cup 2 ME top 4"
+  },
+  "ch-sgp": {
+   "id": "ch-sgp",
+   "league": "ch",
+   "name": "SGP Syndicate",
+   "short": "SGP",
+   "city": "",
+   "region": "NA",
+   "color": "#E6007E",
+   "logo": "assets/logos/challengers/sgp.png",
+   "roster": [
+    "ch-encourage",
+    "cdl-vivid",
+    "ch-deceptixns",
+    "ch-servyr"
+   ],
+   "bench": [
+    null
+   ],
+   "staff": [],
+   "official": true,
+   "note": "Cup 2 squad · Minor last chance"
   }
  },
  "players": {
@@ -5159,8 +5186,8 @@
    "league": "cdl",
    "role": "SMG",
    "photo": "assets/players/bp-cdl-vivid.png",
-   "status": "inactive",
-   "teamId": null,
+   "status": "signed",
+   "teamId": "ch-sgp",
    "stats": null,
    "veteran": true,
    "accolades": {
@@ -5659,7 +5686,7 @@
    "role": "Player",
    "photo": "assets/players/bp-ch-encourage.png",
    "status": "signed",
-   "teamId": "ch-stallions",
+   "teamId": "ch-sgp",
    "stats": null,
    "mw4": true,
    "realName": "Jordan Byrd"
@@ -10246,6 +10273,30 @@
     "seasonMvps": []
    },
    "realName": "Abraham Jose Agbing"
+  },
+  "ch-deceptixns": {
+   "id": "ch-deceptixns",
+   "name": "Deceptixns",
+   "country": "United States",
+   "league": "ch",
+   "role": "Player",
+   "photo": null,
+   "status": "signed",
+   "teamId": "ch-sgp",
+   "stats": null,
+   "mw4": true
+  },
+  "ch-servyr": {
+   "id": "ch-servyr",
+   "name": "Servyr",
+   "country": "United States",
+   "league": "ch",
+   "role": "Player",
+   "photo": null,
+   "status": "signed",
+   "teamId": "ch-sgp",
+   "stats": null,
+   "mw4": true
   }
  },
  "intel": [
